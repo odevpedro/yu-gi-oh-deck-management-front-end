@@ -123,6 +123,9 @@ cd yu-gi-oh-deck-management-front-end
 # 2. Entre na pasta da aplicacao React
 cd yugioh-duel-react/yugioh-duel-react
 
+# Copie apenas na primeira execucao. VITE_* fica visivel no navegador.
+cp -n .env.example .env
+
 # 3. Instale as dependencias
 npm install
 
